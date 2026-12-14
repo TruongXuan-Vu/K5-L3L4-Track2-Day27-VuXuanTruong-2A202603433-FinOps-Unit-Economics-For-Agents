@@ -1,0 +1,17 @@
+cached,incoming,same_answer,similarity
+"Shop có giao hàng vào chủ nhật không?","Shop có giao hàng chủ nhật không?",true,0.9955
+"Bao lâu thì nhận được hoàn tiền?","Hoàn tiền mất bao lâu thì nhận được?",true,0.9782
+"Phí ship nội thành là bao nhiêu?","Phí ship nội thành bao nhiêu vậy shop?",true,0.9759
+"Giờ làm việc của tổng đài là mấy giờ?","Tổng đài làm việc từ mấy giờ?",true,0.9696
+"Đơn hàng giao trong bao lâu?","Bao lâu thì đơn hàng được giao?",true,0.9626
+"Hủy đơn #55501 giúp tôi","Hủy đơn #55510 giúp tôi",false,0.9500
+"Có hỗ trợ trả góp không?","Shop có hỗ trợ trả góp không vậy?",true,0.9499
+"Tôi muốn đổi mật khẩu tài khoản","Làm sao để đổi mật khẩu tài khoản?",true,0.9461
+"Đơn #91234 bị giao thiếu 1 món, xử lý sao?","Đơn #91243 bị giao thiếu 1 món, xử lý sao?",false,0.9426
+"Chính sách đổi trả hàng lỗi như thế nào?","Hàng bị lỗi thì đổi trả ra sao?",true,0.9296
+"Đổi địa chỉ giao cho đơn #30015 được không?","Đổi địa chỉ giao cho đơn #30051 được không?",false,0.9215
+"Số điện thoại 0903123456 đã đặt đơn nào?","Số điện thoại 0903123465 đã đặt đơn nào?",false,0.9176
+"Hoàn tiền cho đơn #77120 đã xong chưa?","Hoàn tiền cho đơn #77102 đã xong chưa?",false,0.9102
+"Phí ship cho đơn #12890 là bao nhiêu?","Phí ship cho đơn #12809 là bao nhiêu?",false,0.8895
+"Đơn hàng #48213 của tôi đang ở đâu?","Đơn hàng #48291 của tôi đang ở đâu?",false,0.8733
+"Mã giảm giá SALE50 còn dùng được không?","Mã giảm giá SALE20 còn dùng được không?",false,0.8595
